@@ -2,7 +2,7 @@
   "schema": "paper_trend_ai/log/v2",
   "paper_only": true,
   "note": "모의 운용 의견 기록(공개, 암호화 없음). 실제 거래가 아닙니다.",
-  "generated_kst": "2026-11-29T09:25:28",
+  "generated_kst": "2026-11-29T10:01:54",
   "days": [
     {
       "day": "2026-11-28",
@@ -40,7 +40,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.01094,
+          "effect_pctp": 0.0
         },
         "ETH": {
           "base_w": -0.02980119,
@@ -49,7 +51,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.01152,
+          "effect_pctp": 0.0
         },
         "SOL": {
           "base_w": -0.03219545,
@@ -58,7 +62,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.02023,
+          "effect_pctp": 0.0
         },
         "XRP": {
           "base_w": 0.03360683,
@@ -71,7 +77,9 @@
           "proposed_by": [
             "SK(missed)"
           ],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.01243,
+          "effect_pctp": 0.01044
         },
         "DOGE": {
           "base_w": -0.02897483,
@@ -82,7 +90,9 @@
           "proposed_by": [],
           "challenged_by": [
             "SK(QR)"
-          ]
+          ],
+          "ret24h_after": -0.02442,
+          "effect_pctp": 0.0
         },
         "BNB": {
           "base_w": -0.03965872,
@@ -91,7 +101,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.00665,
+          "effect_pctp": 0.0
         },
         "ADA": {
           "base_w": -0.02943427,
@@ -100,7 +112,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.02228,
+          "effect_pctp": 0.0
         },
         "LINK": {
           "base_w": -0.02974818,
@@ -111,7 +125,9 @@
           "proposed_by": [],
           "challenged_by": [
             "SK(QR)"
-          ]
+          ],
+          "ret24h_after": -0.03916,
+          "effect_pctp": 0.0
         },
         "AVAX": {
           "base_w": -0.03161953,
@@ -120,7 +136,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.02528,
+          "effect_pctp": 0.0
         },
         "LTC": {
           "base_w": 0.03775806,
@@ -131,7 +149,9 @@
           "proposed_by": [],
           "challenged_by": [
             "SK(QR)"
-          ]
+          ],
+          "ret24h_after": -0.02098,
+          "effect_pctp": -0.0
         },
         "SUI": {
           "base_w": -0.0287575,
@@ -140,7 +160,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.02664,
+          "effect_pctp": 0.0
         },
         "PEPE": {
           "base_w": -0.022485,
@@ -151,13 +173,169 @@
           "proposed_by": [],
           "challenged_by": [
             "SK(QR)"
-          ]
+          ],
+          "ret24h_after": -0.04607,
+          "effect_pctp": 0.0
         }
       },
       "source_index": {
         "n37": {
           "title": "3x XRP ETFs Scheduled for Nov. 30 Effective Date After SEC Filing Update - KuCoin",
           "t": "2026-11-27T04:07:09Z",
+          "src": "google_news"
+        }
+      }
+    },
+    {
+      "day": "2026-11-29",
+      "status": "ok",
+      "status_reason": "",
+      "sealed_kst": "2026-11-29T09:51:41",
+      "seal_target_met": true,
+      "roles": {
+        "QR": {
+          "valid": true,
+          "received_kst": "2026-11-29T09:13:50",
+          "late": false,
+          "reason": ""
+        },
+        "MI": {
+          "valid": true,
+          "received_kst": "2026-11-29T09:13:53",
+          "late": false,
+          "reason": ""
+        },
+        "SK": {
+          "needed": true,
+          "called": true,
+          "valid": true,
+          "received_kst": "2026-11-29T09:14:14",
+          "late": false,
+          "reason": ""
+        }
+      },
+      "coins": {
+        "BTC": {
+          "base_w": -0.04173227,
+          "m": 1.0,
+          "ai_w": -0.04173227,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "ETH": {
+          "base_w": -0.04112253,
+          "m": 1.0,
+          "ai_w": -0.04112253,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "SOL": {
+          "base_w": -0.02960127,
+          "m": 1.0,
+          "ai_w": -0.02960127,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "XRP": {
+          "base_w": 0.03565092,
+          "m": 1.0,
+          "ai_w": 0.03565092,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "DOGE": {
+          "base_w": -0.03136215,
+          "m": 1.0,
+          "ai_w": -0.03136215,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "BNB": {
+          "base_w": -0.04726496,
+          "m": 1.0,
+          "ai_w": -0.04726496,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "ADA": {
+          "base_w": -0.02530651,
+          "m": 1.0,
+          "ai_w": -0.02530651,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "LINK": {
+          "base_w": -0.03195775,
+          "m": 0.75,
+          "ai_w": -0.02396831,
+          "why": "SK: 놓친 위험",
+          "sources": [
+            "n18"
+          ],
+          "proposed_by": [
+            "SK(missed)"
+          ],
+          "challenged_by": [
+            "SK(QR)"
+          ]
+        },
+        "AVAX": {
+          "base_w": -0.02935643,
+          "m": 1.0,
+          "ai_w": -0.02935643,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "LTC": {
+          "base_w": 0.02734899,
+          "m": 1.0,
+          "ai_w": 0.02734899,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "SUI": {
+          "base_w": -0.0267117,
+          "m": 1.0,
+          "ai_w": -0.0267117,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "PEPE": {
+          "base_w": -0.02189329,
+          "m": 0.75,
+          "ai_w": -0.01641997,
+          "why": "QR: 펀딩 -0.096%로 숏 쏠림 극단, 출렁임 1.05 최고",
+          "sources": [],
+          "proposed_by": [
+            "QR"
+          ],
+          "challenged_by": []
+        }
+      },
+      "source_index": {
+        "n18": {
+          "title": "Crypto News Today: Binance Ends Freeze, Fidelity Files LINK ETF - CoinMarketCap",
+          "t": "2026-11-28T10:32:22Z",
           "src": "google_news"
         }
       }

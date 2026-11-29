@@ -1,0 +1,164 @@
+{
+  "schema": "paper_trend_ai/opinion/v2",
+  "day": "2026-11-29",
+  "base_boundary_utc": "2026-11-29T00:00:00Z",
+  "apply_at_kst": "2026-11-29T10:00:00",
+  "apply_at_utc": "2026-11-29T01:00:00Z",
+  "sealed_utc": "2026-11-29T00:51:41Z",
+  "sealed_kst": "2026-11-29T09:51:41",
+  "seal_target_met": true,
+  "status": "ok",
+  "status_reason": "",
+  "roles": {
+    "QR": {
+      "valid": true,
+      "received_kst": "2026-11-29T09:13:50",
+      "late": false,
+      "reason": ""
+    },
+    "MI": {
+      "valid": true,
+      "received_kst": "2026-11-29T09:13:53",
+      "late": false,
+      "reason": ""
+    },
+    "SK": {
+      "needed": true,
+      "called": true,
+      "valid": true,
+      "received_kst": "2026-11-29T09:14:14",
+      "late": false,
+      "reason": ""
+    }
+  },
+  "coins": {
+    "BTC": {
+      "base_w": -0.04173227,
+      "m": 1.0,
+      "ai_w": -0.04173227,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ETH": {
+      "base_w": -0.04112253,
+      "m": 1.0,
+      "ai_w": -0.04112253,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SOL": {
+      "base_w": -0.02960127,
+      "m": 1.0,
+      "ai_w": -0.02960127,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "XRP": {
+      "base_w": 0.03565092,
+      "m": 1.0,
+      "ai_w": 0.03565092,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "DOGE": {
+      "base_w": -0.03136215,
+      "m": 1.0,
+      "ai_w": -0.03136215,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "BNB": {
+      "base_w": -0.04726496,
+      "m": 1.0,
+      "ai_w": -0.04726496,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ADA": {
+      "base_w": -0.02530651,
+      "m": 1.0,
+      "ai_w": -0.02530651,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LINK": {
+      "base_w": -0.03195775,
+      "m": 0.75,
+      "ai_w": -0.02396831,
+      "why": "SK: 놓친 위험",
+      "sources": [
+        "n18"
+      ],
+      "proposed_by": [
+        "SK(missed)"
+      ],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    },
+    "AVAX": {
+      "base_w": -0.02935643,
+      "m": 1.0,
+      "ai_w": -0.02935643,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LTC": {
+      "base_w": 0.02734899,
+      "m": 1.0,
+      "ai_w": 0.02734899,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SUI": {
+      "base_w": -0.0267117,
+      "m": 1.0,
+      "ai_w": -0.0267117,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "PEPE": {
+      "base_w": -0.02189329,
+      "m": 0.75,
+      "ai_w": -0.01641997,
+      "why": "QR: 펀딩 -0.096%로 숏 쏠림 극단, 출렁임 1.05 최고",
+      "sources": [],
+      "proposed_by": [
+        "QR"
+      ],
+      "challenged_by": []
+    }
+  },
+  "gross_base": 0.389309,
+  "gross_ai_before_cap": 0.375846,
+  "input_sha256": "c7f42b090c71b00d40673d4f0786bcb46669ac7f9d405cbb920bd8c73b5e31d1",
+  "prereg_sha256": "2a2786e0da3f34c69c8f9b325f64380b50b23a806b8b7478c7b55344a0645b2b",
+  "hash": "bafee242f5430a1ed8eb2abcf742676867618a4b0b0b2b9a38d30211ee0780aa",
+  "source_index": {
+    "n18": {
+      "title": "Crypto News Today: Binance Ends Freeze, Fidelity Files LINK ETF - CoinMarketCap",
+      "t": "2026-11-28T10:32:22Z",
+      "src": "google_news"
+    }
+  }
+}
