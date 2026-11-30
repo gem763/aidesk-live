@@ -2,7 +2,7 @@
   "schema": "paper_trend_ai/log/v2",
   "paper_only": true,
   "note": "모의 운용 의견 기록(공개, 암호화 없음). 실제 거래가 아닙니다.",
-  "generated_kst": "2026-11-30T09:25:03",
+  "generated_kst": "2026-11-30T10:01:51",
   "days": [
     {
       "day": "2026-11-28",
@@ -222,7 +222,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.01604,
+          "effect_pctp": -0.0
         },
         "ETH": {
           "base_w": -0.04112253,
@@ -231,7 +233,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.01195,
+          "effect_pctp": -0.0
         },
         "SOL": {
           "base_w": -0.02960127,
@@ -240,7 +244,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.01737,
+          "effect_pctp": -0.0
         },
         "XRP": {
           "base_w": 0.03565092,
@@ -249,7 +255,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.00341,
+          "effect_pctp": 0.0
         },
         "DOGE": {
           "base_w": -0.03136215,
@@ -258,7 +266,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.0197,
+          "effect_pctp": -0.0
         },
         "BNB": {
           "base_w": -0.04726496,
@@ -267,7 +277,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.00905,
+          "effect_pctp": -0.0
         },
         "ADA": {
           "base_w": -0.02530651,
@@ -276,7 +288,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.00552,
+          "effect_pctp": 0.0
         },
         "LINK": {
           "base_w": -0.03195775,
@@ -291,7 +305,9 @@
           ],
           "challenged_by": [
             "SK(QR)"
-          ]
+          ],
+          "ret24h_after": 0.01244,
+          "effect_pctp": 0.00994
         },
         "AVAX": {
           "base_w": -0.02935643,
@@ -300,7 +316,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.00807,
+          "effect_pctp": 0.0
         },
         "LTC": {
           "base_w": 0.02734899,
@@ -309,7 +327,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": -0.00524,
+          "effect_pctp": -0.0
         },
         "SUI": {
           "base_w": -0.0267117,
@@ -318,7 +338,9 @@
           "why": "기본안 유지",
           "sources": [],
           "proposed_by": [],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.0029,
+          "effect_pctp": -0.0
         },
         "PEPE": {
           "base_w": -0.02189329,
@@ -329,7 +351,9 @@
           "proposed_by": [
             "QR"
           ],
-          "challenged_by": []
+          "challenged_by": [],
+          "ret24h_after": 0.03554,
+          "effect_pctp": 0.01945
         }
       },
       "source_index": {
@@ -339,6 +363,152 @@
           "src": "google_news"
         }
       }
+    },
+    {
+      "day": "2026-11-30",
+      "status": "ok",
+      "status_reason": "봉인이 09:55 목표를 넘겼지만 10:00 전이라 반영",
+      "sealed_kst": "2026-11-30T09:57:35",
+      "seal_target_met": false,
+      "roles": {
+        "QR": {
+          "valid": true,
+          "received_kst": "2026-11-30T09:10:23",
+          "late": false,
+          "reason": ""
+        },
+        "MI": {
+          "valid": true,
+          "received_kst": "2026-11-30T09:10:23",
+          "late": false,
+          "reason": ""
+        },
+        "SK": {
+          "needed": true,
+          "called": true,
+          "valid": true,
+          "received_kst": "2026-11-30T09:10:45",
+          "late": false,
+          "reason": ""
+        }
+      },
+      "coins": {
+        "BTC": {
+          "base_w": -0.04296656,
+          "m": 1.0,
+          "ai_w": -0.04296656,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "ETH": {
+          "base_w": -0.03824638,
+          "m": 1.0,
+          "ai_w": -0.03824638,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "SOL": {
+          "base_w": -0.03286991,
+          "m": 1.0,
+          "ai_w": -0.03286991,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "XRP": {
+          "base_w": 0.03819828,
+          "m": 1.0,
+          "ai_w": 0.03819828,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "DOGE": {
+          "base_w": -0.03191847,
+          "m": 1.0,
+          "ai_w": -0.03191847,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": [
+            "SK(QR)"
+          ]
+        },
+        "BNB": {
+          "base_w": -0.04394467,
+          "m": 1.0,
+          "ai_w": -0.04394467,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "ADA": {
+          "base_w": -0.03375278,
+          "m": 1.0,
+          "ai_w": -0.03375278,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "LINK": {
+          "base_w": -0.03262867,
+          "m": 1.0,
+          "ai_w": -0.03262867,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": [
+            "SK(QR)"
+          ]
+        },
+        "AVAX": {
+          "base_w": -0.03252181,
+          "m": 1.0,
+          "ai_w": -0.03252181,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "LTC": {
+          "base_w": 0.03444157,
+          "m": 1.0,
+          "ai_w": 0.03444157,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "SUI": {
+          "base_w": -0.03537416,
+          "m": 1.0,
+          "ai_w": -0.03537416,
+          "why": "기본안 유지",
+          "sources": [],
+          "proposed_by": [],
+          "challenged_by": []
+        },
+        "PEPE": {
+          "base_w": -0.02448022,
+          "m": 0.5,
+          "ai_w": -0.01224011,
+          "why": "QR: 펀딩 -0.12% 숏 쏠림 극단, 7일 역행, 출렁임 최고",
+          "sources": [],
+          "proposed_by": [
+            "QR"
+          ],
+          "challenged_by": []
+        }
+      },
+      "source_index": {}
     }
   ]
 }

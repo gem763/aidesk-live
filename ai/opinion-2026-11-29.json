@@ -39,7 +39,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.01604,
+      "effect_pctp": -0.0
     },
     "ETH": {
       "base_w": -0.04112253,
@@ -48,7 +50,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.01195,
+      "effect_pctp": -0.0
     },
     "SOL": {
       "base_w": -0.02960127,
@@ -57,7 +61,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.01737,
+      "effect_pctp": -0.0
     },
     "XRP": {
       "base_w": 0.03565092,
@@ -66,7 +72,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.00341,
+      "effect_pctp": 0.0
     },
     "DOGE": {
       "base_w": -0.03136215,
@@ -75,7 +83,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.0197,
+      "effect_pctp": -0.0
     },
     "BNB": {
       "base_w": -0.04726496,
@@ -84,7 +94,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.00905,
+      "effect_pctp": -0.0
     },
     "ADA": {
       "base_w": -0.02530651,
@@ -93,7 +105,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": -0.00552,
+      "effect_pctp": 0.0
     },
     "LINK": {
       "base_w": -0.03195775,
@@ -108,7 +122,9 @@
       ],
       "challenged_by": [
         "SK(QR)"
-      ]
+      ],
+      "ret24h_after": 0.01244,
+      "effect_pctp": 0.00994
     },
     "AVAX": {
       "base_w": -0.02935643,
@@ -117,7 +133,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": -0.00807,
+      "effect_pctp": 0.0
     },
     "LTC": {
       "base_w": 0.02734899,
@@ -126,7 +144,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": -0.00524,
+      "effect_pctp": -0.0
     },
     "SUI": {
       "base_w": -0.0267117,
@@ -135,7 +155,9 @@
       "why": "기본안 유지",
       "sources": [],
       "proposed_by": [],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.0029,
+      "effect_pctp": -0.0
     },
     "PEPE": {
       "base_w": -0.02189329,
@@ -146,7 +168,9 @@
       "proposed_by": [
         "QR"
       ],
-      "challenged_by": []
+      "challenged_by": [],
+      "ret24h_after": 0.03554,
+      "effect_pctp": 0.01945
     }
   },
   "gross_base": 0.389309,

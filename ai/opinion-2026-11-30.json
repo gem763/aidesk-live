@@ -1,0 +1,156 @@
+{
+  "schema": "paper_trend_ai/opinion/v2",
+  "day": "2026-11-30",
+  "base_boundary_utc": "2026-11-30T00:00:00Z",
+  "apply_at_kst": "2026-11-30T10:00:00",
+  "apply_at_utc": "2026-11-30T01:00:00Z",
+  "sealed_utc": "2026-11-30T00:57:35Z",
+  "sealed_kst": "2026-11-30T09:57:35",
+  "seal_target_met": false,
+  "status": "ok",
+  "status_reason": "봉인이 09:55 목표를 넘겼지만 10:00 전이라 반영",
+  "roles": {
+    "QR": {
+      "valid": true,
+      "received_kst": "2026-11-30T09:10:23",
+      "late": false,
+      "reason": ""
+    },
+    "MI": {
+      "valid": true,
+      "received_kst": "2026-11-30T09:10:23",
+      "late": false,
+      "reason": ""
+    },
+    "SK": {
+      "needed": true,
+      "called": true,
+      "valid": true,
+      "received_kst": "2026-11-30T09:10:45",
+      "late": false,
+      "reason": ""
+    }
+  },
+  "coins": {
+    "BTC": {
+      "base_w": -0.04296656,
+      "m": 1.0,
+      "ai_w": -0.04296656,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ETH": {
+      "base_w": -0.03824638,
+      "m": 1.0,
+      "ai_w": -0.03824638,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SOL": {
+      "base_w": -0.03286991,
+      "m": 1.0,
+      "ai_w": -0.03286991,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "XRP": {
+      "base_w": 0.03819828,
+      "m": 1.0,
+      "ai_w": 0.03819828,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "DOGE": {
+      "base_w": -0.03191847,
+      "m": 1.0,
+      "ai_w": -0.03191847,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    },
+    "BNB": {
+      "base_w": -0.04394467,
+      "m": 1.0,
+      "ai_w": -0.04394467,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ADA": {
+      "base_w": -0.03375278,
+      "m": 1.0,
+      "ai_w": -0.03375278,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LINK": {
+      "base_w": -0.03262867,
+      "m": 1.0,
+      "ai_w": -0.03262867,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    },
+    "AVAX": {
+      "base_w": -0.03252181,
+      "m": 1.0,
+      "ai_w": -0.03252181,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LTC": {
+      "base_w": 0.03444157,
+      "m": 1.0,
+      "ai_w": 0.03444157,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SUI": {
+      "base_w": -0.03537416,
+      "m": 1.0,
+      "ai_w": -0.03537416,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "PEPE": {
+      "base_w": -0.02448022,
+      "m": 0.5,
+      "ai_w": -0.01224011,
+      "why": "QR: 펀딩 -0.12% 숏 쏠림 극단, 7일 역행, 출렁임 최고",
+      "sources": [],
+      "proposed_by": [
+        "QR"
+      ],
+      "challenged_by": []
+    }
+  },
+  "gross_base": 0.421343,
+  "gross_ai_before_cap": 0.409103,
+  "input_sha256": "d3a08423742d469be6a87a50aecd34d34faa9e0de373118ab014f7674786a891",
+  "prereg_sha256": "2a2786e0da3f34c69c8f9b325f64380b50b23a806b8b7478c7b55344a0645b2b",
+  "hash": "9d6ac47d3416c2dea00775c08726aa234de48bf4e8e6d6194c3c9390ac48ea31",
+  "source_index": {}
+}
