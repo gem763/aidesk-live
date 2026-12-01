@@ -1,0 +1,154 @@
+{
+  "schema": "paper_trend_ai/opinion/v2",
+  "day": "2026-12-01",
+  "base_boundary_utc": "2026-12-01T00:00:00Z",
+  "apply_at_kst": "2026-12-01T10:00:00",
+  "apply_at_utc": "2026-12-01T01:00:00Z",
+  "sealed_utc": "2026-12-01T00:53:56Z",
+  "sealed_kst": "2026-12-01T09:53:56",
+  "seal_target_met": true,
+  "status": "ok",
+  "status_reason": "",
+  "roles": {
+    "QR": {
+      "valid": true,
+      "received_kst": "2026-12-01T09:11:06",
+      "late": false,
+      "reason": ""
+    },
+    "MI": {
+      "valid": true,
+      "received_kst": "2026-12-01T09:11:09",
+      "late": false,
+      "reason": ""
+    },
+    "SK": {
+      "needed": true,
+      "called": true,
+      "valid": true,
+      "received_kst": "2026-12-01T09:11:27",
+      "late": false,
+      "reason": ""
+    }
+  },
+  "coins": {
+    "BTC": {
+      "base_w": -0.04076888,
+      "m": 1.0,
+      "ai_w": -0.04076888,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ETH": {
+      "base_w": -0.03513923,
+      "m": 1.0,
+      "ai_w": -0.03513923,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SOL": {
+      "base_w": -0.03684568,
+      "m": 1.0,
+      "ai_w": -0.03684568,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "XRP": {
+      "base_w": 0.04585344,
+      "m": 1.0,
+      "ai_w": 0.04585344,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "DOGE": {
+      "base_w": -0.03059154,
+      "m": 1.0,
+      "ai_w": -0.03059154,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    },
+    "BNB": {
+      "base_w": -0.05115924,
+      "m": 1.0,
+      "ai_w": -0.05115924,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ADA": {
+      "base_w": -0.03079122,
+      "m": 1.0,
+      "ai_w": -0.03079122,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LINK": {
+      "base_w": -0.03616696,
+      "m": 1.0,
+      "ai_w": -0.03616696,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "AVAX": {
+      "base_w": -0.03137752,
+      "m": 1.0,
+      "ai_w": -0.03137752,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LTC": {
+      "base_w": 0.03735297,
+      "m": 1.0,
+      "ai_w": 0.03735297,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SUI": {
+      "base_w": -0.02766922,
+      "m": 1.0,
+      "ai_w": -0.02766922,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "PEPE": {
+      "base_w": -0.02622714,
+      "m": 1.0,
+      "ai_w": -0.02622714,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    }
+  },
+  "gross_base": 0.429943,
+  "gross_ai_before_cap": 0.429943,
+  "input_sha256": "7c4541a0f89c88a989f8981c4a3e4962c3456389cd3f8fcfb1cc7fc4c65a569b",
+  "prereg_sha256": "2a2786e0da3f34c69c8f9b325f64380b50b23a806b8b7478c7b55344a0645b2b",
+  "hash": "db46d276fbe1acbada80ddae1db159b73f8da38f76620ba5a8d7d7dc85aa3f77",
+  "source_index": {}
+}
