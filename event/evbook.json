@@ -20,7 +20,7 @@
   }
  },
  "chain": {
-  "notices": "4b93613755a94c53e3b874a57e8cbced852b4d4d44a6fb8136a0ceccbf531d72"
+  "notices": "fcce9c60259b92bafc7a47f7c09b1cd077ccd62fe97d8cdbd3f5c896f57bf6ef"
  },
  "equity": [
   {
@@ -31,13 +31,22 @@
    },
    "t_kst": "2026-11-28 02:33",
    "t_ms": 1795800798485
+  },
+  {
+   "eq": {
+    "EV-A": 10000000,
+    "EV-AI": 10000000,
+    "EV-B": 10000000
+   },
+   "t_kst": "2026-12-01 16:05",
+   "t_ms": 1796108740304
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-01 15:35",
+  "generated_kst": "2026-12-01 16:05",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -50,7 +59,18 @@
   },
   "version": "evbook 1.2 (2026-11-27, perp settlement cap + zero-volume bars, MI r3)"
  },
- "notices": [],
+ "notices": [
+  {
+   "action": "no open position affected",
+   "ambiguous": false,
+   "coins": [],
+   "detect_delay_min": 5.4,
+   "kind": "rule_change",
+   "release_kst": "2026-12-01 16:00",
+   "research_def_match": null,
+   "title": "Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-04)"
+  }
+ ],
  "open": [],
  "reviews": [],
  "scores": [],
