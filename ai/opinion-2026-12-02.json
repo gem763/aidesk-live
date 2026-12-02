@@ -1,0 +1,152 @@
+{
+  "schema": "paper_trend_ai/opinion/v2",
+  "day": "2026-12-02",
+  "base_boundary_utc": "2026-12-02T00:00:00Z",
+  "apply_at_kst": "2026-12-02T10:00:00",
+  "apply_at_utc": "2026-12-02T01:00:00Z",
+  "sealed_utc": "2026-12-02T00:58:24Z",
+  "sealed_kst": "2026-12-02T09:58:24",
+  "seal_target_met": false,
+  "status": "ok",
+  "status_reason": "봉인이 09:55 목표를 넘겼지만 10:00 전이라 반영",
+  "roles": {
+    "QR": {
+      "valid": true,
+      "received_kst": "2026-12-02T09:15:53",
+      "late": false,
+      "reason": ""
+    },
+    "MI": {
+      "valid": true,
+      "received_kst": "2026-12-02T09:15:51",
+      "late": false,
+      "reason": ""
+    },
+    "SK": {
+      "needed": true,
+      "called": true,
+      "valid": true,
+      "received_kst": "2026-12-02T09:16:07",
+      "late": false,
+      "reason": ""
+    }
+  },
+  "coins": {
+    "BTC": {
+      "base_w": -0.04577911,
+      "m": 1.0,
+      "ai_w": -0.04577911,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ETH": {
+      "base_w": -0.04156849,
+      "m": 1.0,
+      "ai_w": -0.04156849,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SOL": {
+      "base_w": -0.03513226,
+      "m": 1.0,
+      "ai_w": -0.03513226,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "XRP": {
+      "base_w": 0.0440272,
+      "m": 1.0,
+      "ai_w": 0.0440272,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "DOGE": {
+      "base_w": -0.03846111,
+      "m": 1.0,
+      "ai_w": -0.03846111,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": [
+        "SK(QR)"
+      ]
+    },
+    "BNB": {
+      "base_w": -0.04129793,
+      "m": 1.0,
+      "ai_w": -0.04129793,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "ADA": {
+      "base_w": -0.03179892,
+      "m": 1.0,
+      "ai_w": -0.03179892,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LINK": {
+      "base_w": -0.03397114,
+      "m": 1.0,
+      "ai_w": -0.03397114,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "AVAX": {
+      "base_w": -0.03491269,
+      "m": 1.0,
+      "ai_w": -0.03491269,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "LTC": {
+      "base_w": 0.04105024,
+      "m": 1.0,
+      "ai_w": 0.04105024,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "SUI": {
+      "base_w": -0.03014095,
+      "m": 1.0,
+      "ai_w": -0.03014095,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    },
+    "PEPE": {
+      "base_w": -0.01781723,
+      "m": 1.0,
+      "ai_w": -0.01781723,
+      "why": "기본안 유지",
+      "sources": [],
+      "proposed_by": [],
+      "challenged_by": []
+    }
+  },
+  "gross_base": 0.435957,
+  "gross_ai_before_cap": 0.435957,
+  "input_sha256": "a361da0c063d08c41ea6709bf478b5d3882478685c94809c14ddcbbef6050619",
+  "prereg_sha256": "2a2786e0da3f34c69c8f9b325f64380b50b23a806b8b7478c7b55344a0645b2b",
+  "hash": "be8db5484152bf6de2b2ce0ee4d8c98a23c49c778e5297188f3ee88fc5f1860f",
+  "source_index": {}
+}
