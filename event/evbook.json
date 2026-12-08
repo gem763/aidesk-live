@@ -1,19 +1,19 @@
 {
  "books": {
   "EV-A": {
-   "equity_krw": 9910968,
+   "equity_krw": 9871836,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-AI": {
-   "equity_krw": 9911414,
+   "equity_krw": 9871479,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-B": {
-   "equity_krw": 9954755,
+   "equity_krw": 9935740,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
@@ -85,7 +85,7 @@
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-08 13:05",
+  "generated_kst": "2026-12-08 13:20",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -143,7 +143,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
    "mae_pct": 20.75,
-   "mark_px": 0.05799,
+   "mark_px": 0.05895,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -160,7 +160,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -10.4
+   "unreal_ret_pct": -12.22
   },
   {
    "book": "EV-B",
@@ -169,7 +169,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 20.75,
-   "mark_px": 0.05819,
+   "mark_px": 0.05895,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -186,7 +186,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -10.78
+   "unreal_ret_pct": -12.22
   },
   {
    "book": "EV-AI",
@@ -195,7 +195,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 20.75,
-   "mark_px": 0.05799,
+   "mark_px": 0.05895,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -212,7 +212,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -10.4
+   "unreal_ret_pct": -12.22
   },
   {
    "book": "EV-A",
@@ -221,7 +221,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
    "mae_pct": 25.3,
-   "mark_px": 0.6003,
+   "mark_px": 0.6339,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -238,7 +238,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -7.09
+   "unreal_ret_pct": -13.08
   },
   {
    "book": "EV-B",
@@ -247,7 +247,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.5998,
+   "mark_px": 0.6343,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -264,7 +264,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -7.0
+   "unreal_ret_pct": -13.15
   },
   {
    "book": "EV-AI",
@@ -273,7 +273,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.5998,
+   "mark_px": 0.6343,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -290,7 +290,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -7.0
+   "unreal_ret_pct": -13.15
   }
  ],
  "reviews": [
