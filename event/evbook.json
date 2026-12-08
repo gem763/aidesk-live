@@ -13,10 +13,10 @@
    "realized_krw": -54635
   },
   "EV-B": {
-   "equity_krw": 10015667,
-   "n_closed": 0,
-   "n_open": 2,
-   "realized_krw": 0
+   "equity_krw": 9962873,
+   "n_closed": 1,
+   "n_open": 1,
+   "realized_krw": -78855
   }
  },
  "chain": {
@@ -24,7 +24,7 @@
   "reviews": "f2a698e32ddfe396ef75c1f7a250e0ed01467f0187b96a31bde3fa624fa23b60",
   "scores": "b900c7f1b770305157a3d10286b40f008b106bfc11ab0b075ecce108f11750b0",
   "signals": "15a609725034d5bff520cd04702cc0538291bcac683295ad9908a6556dae8e3f",
-  "trades": "087ba673db0345ec65eee4cb8919991b68ad8888b7538907ff12eba63e895a3a"
+  "trades": "b07c087a3ca76d5f442f0072c7d4ac33690059846c37724a2bb6f573edb0a451"
  },
  "equity": [
   {
@@ -188,13 +188,22 @@
    },
    "t_kst": "2026-12-09 00:20",
    "t_ms": 1796743238544
+  },
+  {
+   "eq": {
+    "EV-A": 9945365,
+    "EV-AI": 9945365,
+    "EV-B": 9962873
+   },
+   "t_kst": "2026-12-09 00:50",
+   "t_ms": 1796745038560
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-09 00:35",
+  "generated_kst": "2026-12-09 00:50",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -249,36 +258,10 @@
    "book": "EV-B",
    "delay_min": 5.5,
    "entry_kst": "2026-12-08 12:05",
-   "entry_px": 0.052528464,
-   "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
-   "mae_pct": 24.75,
-   "mark_px": 0.05889,
-   "notional_krw": 250000.0,
-   "open_frac": 1.0,
-   "settle_kst": "2026-12-14 18:00",
-   "signals": {
-    "funding_1h_first_kst": null,
-    "funding_floor_first_kst": null,
-    "last_funding": 5e-05,
-    "last_interval_h": 4.0,
-    "mark_vs_entry_pct": 13.12,
-    "notice_id": "291733",
-    "notice_kst": "2026-12-08 12:00",
-    "oi30_growth": 0.1075,
-    "oi30_topq": false,
-    "sym": "HEIUSDT"
-   },
-   "sym": "HEIUSDT",
-   "unreal_ret_pct": -12.11
-  },
-  {
-   "book": "EV-B",
-   "delay_min": 5.5,
-   "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.4558,
+   "mark_px": 0.4661,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -295,7 +278,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 18.69
+   "unreal_ret_pct": 16.85
   }
  ],
  "reviews": [
@@ -448,6 +431,22 @@
    "reason": "AI: no decision by deadline -> default close (4h_decision)",
    "ret_pct": 4.34,
    "sym": "MOVRUSDT"
+  },
+  {
+   "book": "EV-B",
+   "coin": "HEI",
+   "delay_min": 5.5,
+   "entry_kst": "2026-12-08 12:05",
+   "entry_px": 0.052528464,
+   "exit_fill": 0.06905227679999999,
+   "exit_kst": "2026-12-09 00:48",
+   "funding_pct": 0.015,
+   "mae_pct": 33.17,
+   "pid": "EV-B:HEIUSDT:291733",
+   "pnl_krw": -78855,
+   "reason": "stop +30%",
+   "ret_pct": -31.54,
+   "sym": "HEIUSDT"
   }
  ]
 }
