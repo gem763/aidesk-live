@@ -13,7 +13,7 @@
    "realized_krw": -54635
   },
   "EV-B": {
-   "equity_krw": 10004533,
+   "equity_krw": 10000117,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
@@ -22,7 +22,7 @@
  "chain": {
   "notices": "9581bf60821a3888e3c8b95bb4290d299b74ee2e0d1435b6b6cdb775c9ae22d4",
   "reviews": "f2a698e32ddfe396ef75c1f7a250e0ed01467f0187b96a31bde3fa624fa23b60",
-  "signals": "c9a36f02db4928d6962f9e84b782082afb759ac06a5b7549a44b6c2f1e4e2236",
+  "signals": "15a609725034d5bff520cd04702cc0538291bcac683295ad9908a6556dae8e3f",
   "trades": "087ba673db0345ec65eee4cb8919991b68ad8888b7538907ff12eba63e895a3a"
  },
  "equity": [
@@ -151,13 +151,22 @@
    },
    "t_kst": "2026-12-08 20:05",
    "t_ms": 1796727939643
+  },
+  {
+   "eq": {
+    "EV-A": 9945365,
+    "EV-AI": 9945365,
+    "EV-B": 10000117
+   },
+   "t_kst": "2026-12-08 21:05",
+   "t_ms": 1796731539470
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-08 20:50",
+  "generated_kst": "2026-12-08 21:05",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -215,7 +224,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 24.75,
-   "mark_px": 0.05831,
+   "mark_px": 0.06,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -232,7 +241,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -11.01
+   "unreal_ret_pct": -14.22
   },
   {
    "book": "EV-B",
@@ -241,16 +250,16 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.487,
+   "mark_px": 0.4788,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
    "signals": {
     "funding_1h_first_kst": null,
     "funding_floor_first_kst": null,
-    "last_funding": 9.9e-07,
+    "last_funding": -0.00015537,
     "last_interval_h": 4.0,
-    "mark_vs_entry_pct": -1.49,
+    "mark_vs_entry_pct": -14.59,
     "notice_id": "291733",
     "notice_kst": "2026-12-08 12:00",
     "oi30_growth": 0.1764,
@@ -258,7 +267,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 13.12
+   "unreal_ret_pct": 14.59
   }
  ],
  "reviews": [
@@ -337,9 +346,9 @@
   {
    "funding_1h_first_kst": null,
    "funding_floor_first_kst": null,
-   "last_funding": 9.9e-07,
+   "last_funding": -0.00015537,
    "last_interval_h": 4.0,
-   "mark_vs_entry_pct": -1.49,
+   "mark_vs_entry_pct": -14.59,
    "notice_id": "291733",
    "notice_kst": "2026-12-08 12:00",
    "oi30_growth": 0.1764,
