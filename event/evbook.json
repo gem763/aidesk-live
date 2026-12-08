@@ -1,19 +1,19 @@
 {
  "books": {
   "EV-A": {
-   "equity_krw": 9955995,
+   "equity_krw": 9920895,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-AI": {
-   "equity_krw": 9955817,
+   "equity_krw": 9920360,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-B": {
-   "equity_krw": 9977418,
+   "equity_krw": 9960448,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
@@ -21,7 +21,7 @@
  },
  "chain": {
   "notices": "9581bf60821a3888e3c8b95bb4290d299b74ee2e0d1435b6b6cdb775c9ae22d4",
-  "reviews": "0172509164abf57b1f3c295320d3159d8fb49aa9d13673f2fc78396dc5ff6867",
+  "reviews": "f2a698e32ddfe396ef75c1f7a250e0ed01467f0187b96a31bde3fa624fa23b60",
   "signals": "8ab3ca1105b60bc3e39dbfc4455795d5e1f2dd897000fecae89451e4adaa69a4",
   "trades": "23dfa7dbeb28afccbffcb2b46c7256e3b259886cf4c3b18dfe75a78d93c986e4"
  },
@@ -88,13 +88,22 @@
    },
    "t_kst": "2026-12-08 14:05",
    "t_ms": 1796706339472
+  },
+  {
+   "eq": {
+    "EV-A": 9920895,
+    "EV-AI": 9920360,
+    "EV-B": 9960448
+   },
+   "t_kst": "2026-12-08 15:05",
+   "t_ms": 1796709939425
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-08 14:50",
+  "generated_kst": "2026-12-08 15:05",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -152,7 +161,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
    "mae_pct": 20.75,
-   "mark_px": 0.05702,
+   "mark_px": 0.0587,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -169,7 +178,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -8.55
+   "unreal_ret_pct": -11.75
   },
   {
    "book": "EV-B",
@@ -178,7 +187,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 20.75,
-   "mark_px": 0.05702,
+   "mark_px": 0.0587,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -195,7 +204,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -8.55
+   "unreal_ret_pct": -11.75
   },
   {
    "book": "EV-AI",
@@ -204,7 +213,7 @@
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 20.75,
-   "mark_px": 0.05702,
+   "mark_px": 0.0587,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -221,7 +230,7 @@
     "sym": "HEIUSDT"
    },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -8.55
+   "unreal_ret_pct": -11.75
   },
   {
    "book": "EV-A",
@@ -230,7 +239,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
    "mae_pct": 25.3,
-   "mark_px": 0.5602,
+   "mark_px": 0.5816,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -247,7 +256,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 0.06
+   "unreal_ret_pct": -3.75
   },
   {
    "book": "EV-B",
@@ -256,7 +265,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.5615,
+   "mark_px": 0.5816,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -273,7 +282,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -0.17
+   "unreal_ret_pct": -3.75
   },
   {
    "book": "EV-AI",
@@ -282,7 +291,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.5604,
+   "mark_px": 0.5822,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -299,35 +308,35 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 0.03
+   "unreal_ret_pct": -3.86
   }
  ],
  "reviews": [
   {
    "deadline_kst": "2026-12-08 16:05",
    "decision": null,
-   "input_sha256": null,
+   "input_sha256": "1ea358ddc281ada424a56a041c51f933e15bb9c9dab93b33217a3db537455065",
    "kind": "4h_decision",
    "notice_title": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
    "outcome_class": null,
    "pid": "EV-AI:HEIUSDT:291733",
    "rid": "323c622d77ab",
-   "stale": null,
+   "stale": false,
    "status": "pending",
-   "webhook": null
+   "webhook": "not configured (default rule will apply)"
   },
   {
    "deadline_kst": "2026-12-08 16:05",
    "decision": null,
-   "input_sha256": null,
+   "input_sha256": "87782d09e83503088fb24956737a3ba4e866b212e42164138128b73421a5b4f9",
    "kind": "4h_decision",
    "notice_title": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
    "outcome_class": null,
    "pid": "EV-AI:MOVRUSDT:291733",
    "rid": "59a0b856855e",
-   "stale": null,
+   "stale": false,
    "status": "pending",
-   "webhook": null
+   "webhook": "not configured (default rule will apply)"
   }
  ],
  "scores": [],
