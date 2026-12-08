@@ -1,19 +1,19 @@
 {
  "books": {
   "EV-A": {
-   "equity_krw": 9997799,
+   "equity_krw": 9856091,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-AI": {
-   "equity_krw": 9997799,
+   "equity_krw": 9853235,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
   },
   "EV-B": {
-   "equity_krw": 9998900,
+   "equity_krw": 9928046,
    "n_closed": 0,
    "n_open": 2,
    "realized_krw": 0
@@ -22,6 +22,7 @@
  "chain": {
   "notices": "9581bf60821a3888e3c8b95bb4290d299b74ee2e0d1435b6b6cdb775c9ae22d4",
   "reviews": "0172509164abf57b1f3c295320d3159d8fb49aa9d13673f2fc78396dc5ff6867",
+  "signals": "148b4466bb665674b19271c99864f6f79ac1ce818e588ee97db974df6309d394",
   "trades": "23dfa7dbeb28afccbffcb2b46c7256e3b259886cf4c3b18dfe75a78d93c986e4"
  },
  "equity": [
@@ -51,13 +52,22 @@
    },
    "t_kst": "2026-12-08 12:05",
    "t_ms": 1796699139389
+  },
+  {
+   "eq": {
+    "EV-A": 9856091,
+    "EV-AI": 9853235,
+    "EV-B": 9928046
+   },
+   "t_kst": "2026-12-08 12:20",
+   "t_ms": 1796700039457
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-08 12:05",
+  "generated_kst": "2026-12-08 12:20",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -114,14 +124,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.052528464,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
-   "mae_pct": 0.0,
-   "mark_px": 0.05256,
+   "mae_pct": 20.75,
+   "mark_px": 0.06012,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": 5e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 14.45,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "HEIUSDT"
+   },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -14.45
   },
   {
    "book": "EV-B",
@@ -129,14 +150,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
-   "mae_pct": 0.0,
-   "mark_px": 0.05256,
+   "mae_pct": 20.75,
+   "mark_px": 0.06012,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": 5e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 14.45,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "HEIUSDT"
+   },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -14.45
   },
   {
    "book": "EV-AI",
@@ -144,14 +176,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.052528464,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
-   "mae_pct": 0.0,
-   "mark_px": 0.05256,
+   "mae_pct": 20.75,
+   "mark_px": 0.06012,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": 5e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 14.45,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "HEIUSDT"
+   },
    "sym": "HEIUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -14.45
   },
   {
    "book": "EV-A",
@@ -159,14 +202,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.5605634599999999,
    "exit_plan": "4시간 뒤 2026-12-08 16:05",
-   "mae_pct": 0.0,
-   "mark_px": 0.5609,
+   "mae_pct": 25.3,
+   "mark_px": 0.639,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": -2.373e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 13.99,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "MOVRUSDT"
+   },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -13.99
   },
   {
    "book": "EV-B",
@@ -174,14 +228,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
-   "mae_pct": 0.0,
-   "mark_px": 0.5609,
+   "mae_pct": 25.3,
+   "mark_px": 0.639,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": -2.373e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 13.99,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "MOVRUSDT"
+   },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -13.99
   },
   {
    "book": "EV-AI",
@@ -189,14 +254,25 @@
    "entry_kst": "2026-12-08 12:05",
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
-   "mae_pct": 0.0,
-   "mark_px": 0.5609,
+   "mae_pct": 25.3,
+   "mark_px": 0.6422,
    "notional_krw": 500000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
-   "signals": null,
+   "signals": {
+    "funding_1h_first_kst": null,
+    "funding_floor_first_kst": null,
+    "last_funding": -2.373e-05,
+    "last_interval_h": 4.0,
+    "mark_vs_entry_pct": 13.99,
+    "notice_id": "291733",
+    "notice_kst": "2026-12-08 12:00",
+    "oi30_growth": null,
+    "oi30_topq": null,
+    "sym": "MOVRUSDT"
+   },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": -0.06
+   "unreal_ret_pct": -14.56
   }
  ],
  "reviews": [
@@ -228,6 +304,31 @@
   }
  ],
  "scores": [],
- "signals": [],
+ "signals": [
+  {
+   "funding_1h_first_kst": null,
+   "funding_floor_first_kst": null,
+   "last_funding": 5e-05,
+   "last_interval_h": 4.0,
+   "mark_vs_entry_pct": 14.45,
+   "notice_id": "291733",
+   "notice_kst": "2026-12-08 12:00",
+   "oi30_growth": null,
+   "oi30_topq": null,
+   "sym": "HEIUSDT"
+  },
+  {
+   "funding_1h_first_kst": null,
+   "funding_floor_first_kst": null,
+   "last_funding": -2.373e-05,
+   "last_interval_h": 4.0,
+   "mark_vs_entry_pct": 13.99,
+   "notice_id": "291733",
+   "notice_kst": "2026-12-08 12:00",
+   "oi30_growth": null,
+   "oi30_topq": null,
+   "sym": "MOVRUSDT"
+  }
+ ],
  "trades": []
 }
