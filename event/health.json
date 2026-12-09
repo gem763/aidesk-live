@@ -1,7 +1,7 @@
 {
  "errors": 0,
- "last_check_kst": "2026-12-10 08:35",
+ "last_check_kst": "2026-12-10 08:50",
  "paper": true,
- "runs": 1178,
+ "runs": 1179,
  "version": "evbook 1.2 (2026-11-27, perp settlement cap + zero-volume bars, MI r3)"
 }
