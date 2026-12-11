@@ -13,7 +13,7 @@
    "realized_krw": -54635
   },
   "EV-B": {
-   "equity_krw": 10017910,
+   "equity_krw": 10010310,
    "n_closed": 1,
    "n_open": 1,
    "realized_krw": -78855
@@ -23,7 +23,7 @@
   "notices": "9581bf60821a3888e3c8b95bb4290d299b74ee2e0d1435b6b6cdb775c9ae22d4",
   "reviews": "f2a698e32ddfe396ef75c1f7a250e0ed01467f0187b96a31bde3fa624fa23b60",
   "scores": "b900c7f1b770305157a3d10286b40f008b106bfc11ab0b075ecce108f11750b0",
-  "signals": "116afeede21263924c2ad12b191c6f0c051e15aed3ef55694043b94b4a371b5a",
+  "signals": "4f7bfd06e7c95e7a0c9a8c8d5fcb8c7dae7f9ffa550c47a56f65324a35d69bcb",
   "trades": "b07c087a3ca76d5f442f0072c7d4ac33690059846c37724a2bb6f573edb0a451"
  },
  "equity": [
@@ -773,13 +773,22 @@
    },
    "t_kst": "2026-12-11 16:20",
    "t_ms": 1796973638875
+  },
+  {
+   "eq": {
+    "EV-A": 9945365,
+    "EV-AI": 9945365,
+    "EV-B": 10010310
+   },
+   "t_kst": "2026-12-11 17:05",
+   "t_ms": 1796976338967
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-11 16:50",
+  "generated_kst": "2026-12-11 17:05",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -837,16 +846,16 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.3436,
+   "mark_px": 0.361,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
    "signals": {
     "funding_1h_first_kst": null,
     "funding_floor_first_kst": null,
-    "last_funding": 0.00024857,
+    "last_funding": 0.000657,
     "last_interval_h": 4.0,
-    "mark_vs_entry_pct": -34.55,
+    "mark_vs_entry_pct": -35.6,
     "notice_id": "291733",
     "notice_kst": "2026-12-08 12:00",
     "oi30_growth": 0.1764,
@@ -854,7 +863,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 38.7
+   "unreal_ret_pct": 35.6
   }
  ],
  "reviews": [
@@ -933,9 +942,9 @@
   {
    "funding_1h_first_kst": null,
    "funding_floor_first_kst": null,
-   "last_funding": 0.00024857,
+   "last_funding": 0.000657,
    "last_interval_h": 4.0,
-   "mark_vs_entry_pct": -34.55,
+   "mark_vs_entry_pct": -35.6,
    "notice_id": "291733",
    "notice_kst": "2026-12-08 12:00",
    "oi30_growth": 0.1764,
