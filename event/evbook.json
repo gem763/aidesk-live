@@ -13,7 +13,7 @@
    "realized_krw": -54635
   },
   "EV-B": {
-   "equity_krw": 10013750,
+   "equity_krw": 10013840,
    "n_closed": 1,
    "n_open": 1,
    "realized_krw": -78855
@@ -890,13 +890,22 @@
    },
    "t_kst": "2026-12-12 05:05",
    "t_ms": 1797019539273
+  },
+  {
+   "eq": {
+    "EV-A": 9945365,
+    "EV-AI": 9945365,
+    "EV-B": 10013840
+   },
+   "t_kst": "2026-12-12 06:05",
+   "t_ms": 1797023139429
   }
  ],
  "meta": {
   "capital_krw": 10000000,
   "cost_note": "수수료 0.05% + 미끄러짐 0.06% (한쪽), 손절 체결 시 추가 1%, 펀딩비 반영",
   "delist_time_note": "현물 폐지 시각은 공지 제목의 날짜 03:00 UTC(12:00 KST)로 가정",
-  "generated_kst": "2026-12-12 05:50",
+  "generated_kst": "2026-12-12 06:05",
   "paper": true,
   "rules": {
    "ALL": "바이낸스가 그 코인의 레버리지·증거금·펀딩 규칙 변경이나 선물 폐지를 공지하면 EV-A·EV-B는 즉시 청산, EV-AI는 60분 안에 AI 판단(없으면 청산)",
@@ -954,7 +963,7 @@
    "entry_px": 0.5605634599999999,
    "exit_plan": "늦어도 2026-12-13 18:00 (선물 정산 24시간 전)",
    "mae_pct": 25.3,
-   "mark_px": 0.3547,
+   "mark_px": 0.3545,
    "notional_krw": 250000.0,
    "open_frac": 1.0,
    "settle_kst": "2026-12-14 18:00",
@@ -971,7 +980,7 @@
     "sym": "MOVRUSDT"
    },
    "sym": "MOVRUSDT",
-   "unreal_ret_pct": 36.72
+   "unreal_ret_pct": 36.76
   }
  ],
  "reviews": [
